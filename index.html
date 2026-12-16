@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sportoto.nl</title>
+<meta name="claude:search" content="Voorbeeldwebsite voor het domein sportoto.nl in de stijl van een sportweddenschappensite: sportmenu links, wedstrijden met 1-X-2 odds, en een wedbriefje dat de totale odds berekent. Donker met koraalrode accenten en een getekend voetbalveld. Demo zonder echte inzetten; het domein staat te koop.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1218;--pan:#181d26;--pan2:#202733;--line:#2a3240;--ink:#f2f4f8;--mut:#9aa3b2;--acc:#ff5a36;--acc-ink:#fff;--sale-bg:#ff5a36;--sale-ink:#1a0600;--sale-card:#0f1218;--sale-card-ink:#f2f4f8;--foot-bg:#0a0c10;--idea-bg:#141820;--idea-card:#1f2530;--idea-h:#ff8a6e}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}body{margin:0;overflow-x:clip}img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fs{background:var(--acc);color:var(--acc-ink);text-align:center;padding:8px 16px;font-weight:600;font-size:15px}.fs a{color:inherit}
+.sale{background:var(--sale-bg);color:var(--sale-ink);padding:clamp(40px,6vw,80px) 0}
+.sale .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:start}
+.sale h2{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 16px}.sale p{max-width:60ch}
+.sale ul{padding:0;list-style:none;margin:20px 0;display:grid;gap:10px}.sale li{padding-left:22px;position:relative}.sale li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.sale form{display:grid;gap:14px;background:var(--sale-card);color:var(--sale-card-ink);padding:clamp(18px,3vw,28px);border-radius:14px;box-shadow:0 20px 50px #0003}
+.sale form h3{margin:0;font-size:22px}.sale label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.sale input,.sale textarea{font-size:16px;padding:11px 12px;border:1px solid #8886;border-radius:8px;background:#fff;color:#111;min-height:44px;width:100%}
+.sale .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.sale button{min-height:48px;border:0;border-radius:8px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:16px;cursor:pointer;padding:0 18px}
+#bout{border-radius:10px;padding:14px;background:#8881;font-size:15px}#bout a{color:inherit;font-weight:700}#bout button{min-height:40px;margin-top:8px}
+.ideas{background:var(--idea-bg,var(--bg));color:var(--idea-ink,var(--ink));padding:clamp(40px,6vw,72px) 0}.ideas h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;margin:0 0 10px}.ilead{margin:0 0 24px;max-width:60ch;opacity:.85}
+.igrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}.igrid article{background:var(--idea-card,#8881);border-radius:14px;padding:20px}.igrid h3{margin:0 0 6px;font-size:19px;color:var(--idea-h,inherit)}.igrid p{margin:0;font-size:15.5px}
+.foot{background:var(--foot-bg,#111);color:var(--foot-ink,#ddd);padding:28px 0;font-size:14px}.foot p{margin:6px 0}.foot b{font-size:15px}
+.sale li::before{background:#1a0600}.sale button{background:#ff5a36}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif}
+.h{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;letter-spacing:.01em}
+header{background:#0a0c10;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap;max-width:1400px}
+.logo b{font:inherit}.logo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:800 28px/1 "Barlow Condensed",sans-serif}
+.logo em{font-style:normal;color:var(--acc)}
+nav{display:flex;gap:2px;flex-wrap:wrap}nav a{color:var(--mut);text-decoration:none;font-weight:700;padding:10px 12px;border-radius:6px}nav a.on,nav a:hover{color:#fff;background:var(--pan2)}
+.hb{margin-left:auto;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:11px 16px;border-radius:6px}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr) 320px;gap:16px;max-width:1400px;margin:0 auto;padding:16px max(16px,2vw)}
+@media(max-width:1080px){.app{grid-template-columns:minmax(0,1fr) 300px}.side{grid-column:1/-1}}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}}
+.side{background:var(--pan);border-radius:10px;padding:8px;align-self:start}
+.side h3{margin:8px 10px;font-size:14px;color:var(--mut);font-weight:600}
+.sl{display:grid;gap:2px}
+@media(max-width:1080px){.sl{display:flex;overflow-x:auto;gap:6px}.side h3{display:none}}
+.sl button{display:flex;justify-content:space-between;gap:10px;align-items:center;background:none;border:0;color:var(--ink);padding:11px 12px;border-radius:7px;font-weight:600;cursor:pointer;min-height:44px;text-align:left;flex:none}
+.sl button.on,.sl button:hover{background:var(--pan2)}.sl small{color:var(--mut)}
+.promo{border-radius:12px;overflow:hidden;position:relative;background:#14532d}
+.promo svg{display:block;width:100%;height:auto}
+.pt{position:absolute;inset:0;padding:clamp(16px,3vw,32px);display:flex;flex-direction:column;justify-content:center;max-width:62%}
+.pt h1{font:800 clamp(30px,4.6vw,52px)/1.02 "Barlow Condensed",sans-serif;margin:0 0 8px;text-shadow:0 2px 12px #0008}
+.pt p{margin:0 0 14px;font-weight:600;text-shadow:0 1px 8px #000a}
+.pt a{align-self:flex-start;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:6px}
+@media(max-width:560px){.pt{max-width:100%;background:linear-gradient(90deg,#000a,#0000)}.pt p{display:none}}
+.tabs{display:flex;gap:6px;margin:16px 0 10px;flex-wrap:wrap}.tabs button{background:var(--pan);border:1px solid var(--line);color:var(--ink);padding:9px 16px;border-radius:99px;font-weight:700;min-height:42px;cursor:pointer}.tabs button.on{background:var(--ink);color:var(--bg)}
+.lg{background:var(--pan);border-radius:10px;margin-bottom:12px;overflow:hidden}
+.lg h2{margin:0;padding:12px 14px;font-size:15px;color:var(--mut);background:var(--pan2);font-weight:700}
+.m{display:grid;grid-template-columns:54px minmax(0,1fr) repeat(3,minmax(54px,72px));gap:8px;align-items:center;padding:10px 14px;border-top:1px solid var(--line)}
+.m .t{font-size:14px;color:var(--mut)}.m .t b{display:block;color:var(--acc);font-size:12px}
+.m .n div{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.o{background:var(--pan2);border:1px solid var(--line);color:var(--ink);border-radius:6px;min-height:46px;cursor:pointer;font-weight:700;display:grid;line-height:1.1;padding:4px}
+.o small{font-weight:600;color:var(--mut);font-size:12px}.o.on{background:var(--acc);border-color:var(--acc);color:#fff}.o.on small{color:#fff}
+@media(max-width:480px){.m{grid-template-columns:minmax(0,1fr) repeat(3,minmax(48px,1fr))}.m .t{grid-column:1/-1}.m .n{grid-column:1/-1}}
+.slip{background:var(--pan);border-radius:10px;align-self:start;position:sticky;top:78px}
+.slip h2{margin:0;padding:14px;font-size:22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.slip h2 span{background:var(--acc);border-radius:99px;font-size:14px;padding:2px 9px}
+#sl{padding:6px 14px}.si{padding:10px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:4px}.si small{color:var(--mut)}.si b{color:var(--acc)}
+.si button{grid-column:2;grid-row:1;background:none;border:0;color:var(--mut);cursor:pointer;font-size:18px;min-width:32px}
+.emp{color:var(--mut);padding:18px 0;margin:0}
+.sf{padding:14px;display:grid;gap:10px}.sf label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:600}
+.sf input{width:110px;font-size:16px;padding:10px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;text-align:right}
+.tot{display:flex;justify-content:space-between}.tot b{font-size:20px}
+.pl{min-height:50px;border:0;border-radius:8px;background:var(--line);color:var(--mut);font-weight:800;font-size:16px}
+.demo{font-size:13px;color:var(--mut);margin:0}.demo a{color:var(--acc)}
+</style></head><body>
+<div class="fs"><b>sportoto.nl</b> is te koop · <a href="#te-koop">Doe een bod</a></div>
+<header><div class="wrap">
+<a class="logo" href="#"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#fff"/><path d="M14 7l5 3.6-1.9 5.9h-6.2L9 10.6z" fill="#0f1218"/><path d="M14 1v6M19 10.6l6-1.4M17.1 16.5l3.6 5M10.9 16.5l-3.6 5M9 10.6l-6-1.4" stroke="#0f1218" stroke-width="1.4"/></svg><b>sport<em>oto</em></b></a>
+<nav><a class="on" href="#">Sport</a><a href="#">Live</a><a href="#">Toto</a><a href="#">Uitslagen</a></nav>
+<a class="hb" href="#te-koop">Dit domein kopen</a>
+</div></header>
+<div class="app">
+<aside class="side"><h3>Sporten</h3><div class="sl" id="sports"></div></aside>
+<main>
+<div class="promo">
+<svg viewBox="0 0 900 300" aria-hidden="true">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1d14"/><stop offset="1" stop-color="#1d6a3c"/></linearGradient></defs>
+<rect width="900" height="300" fill="url(#sky)"/>
+<g fill="#ffffff" opacity=".1"><circle cx="120" cy="30" r="60"/><circle cx="780" cy="30" r="60"/></g>
+<polygon points="80,300 280,120 620,120 820,300" fill="#2b8a4e"/>
+<g fill="#33985a"><polygon points="137,248 308,120 365,120 223,248"/><polygon points="310,248 422,120 479,120 396,248"/><polygon points="483,248 536,120 593,120 569,248"/><polygon points="656,248 650,120 620,120 742,248" opacity=".6"/></g>
+<g fill="none" stroke="#e9fff1" stroke-width="3" opacity=".85"><polygon points="100,282 288,128 612,128 800,282"/><line x1="450" y1="128" x2="450" y2="282"/><ellipse cx="450" cy="196" rx="70" ry="26"/><polygon points="680,170 598,128 602,128" /><path d="M612 128 L700 205 L760 205 L680 128"/></g>
+<rect x="280" y="96" width="340" height="24" fill="#0c1d14"/><g fill="#ffd9cf" opacity=".5"><rect x="290" y="102" width="12" height="12"/><rect x="320" y="102" width="12" height="12"/><rect x="350" y="102" width="12" height="12"/><rect x="560" y="102" width="12" height="12"/><rect x="590" y="102" width="12" height="12"/></g>
+<ellipse cx="660" cy="262" rx="26" ry="7" fill="#0005"/><circle cx="660" cy="240" r="22" fill="#fff"/><path d="M660 229l8 6-3 9h-10l-3-9z" fill="#1b1f27"/>
+<rect x="720" y="60" width="140" height="44" rx="8" fill="#ff5a36"/><text x="790" y="90" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="24" fill="#fff">LIVE 67'</text>
+</svg>
+<div class="pt"><h1>Voorspel de zondag: 1, X of 2</h1><p>Wedstrijden, live odds en de wekelijkse toto op één plek.</p><a href="#lijst">Naar de wedstrijden</a></div>
+</div>
+<div class="tabs" id="lijst"><button class="on">Vandaag</button><button>Morgen</button><button>Dit weekend</button></div>
+<div id="lgs"></div>
+<p class="demo">Voorbeeldwedstrijden en voorbeeldodds.</p>
+</main>
+<aside class="slip"><h2>Wedbriefje <span id="cnt">0</span></h2>
+<div id="sl"><p class="emp">Klik op een odd om hem toe te voegen.</p></div>
+<div class="sf"><label for="stake">Inzet (€)<input id="stake" inputmode="decimal" value="10"></label>
+<div class="tot"><span>Totale odds</span><b id="to">–</b></div><div class="tot"><span>Mogelijke uitbetaling</span><b id="pay">–</b></div>
+<button class="pl" disabled>Plaatsen uitgeschakeld</button>
+<p class="demo">Dit is een voorbeeldsite: er worden geen weddenschappen aangenomen. <a href="#te-koop">sportoto.nl overnemen?</a></p></div>
+</aside>
+</div>
+<section class="ideas" id="ideeen"><div class="wrap"><h2>Wat kun je met sportoto.nl?</h2><p class="ilead">Een paar ideeën voor de nieuwe eigenaar. De naam is direct bruikbaar en makkelijk te onthouden.</p><div class="igrid"><article><h3>Sportweddenschappen</h3><p>Een korte, sterke naam voor een vergunde bookmaker of een nieuw merk van een bestaande partij.</p></article><article><h3>Voorspellingsspel</h3><p>Een gratis toto-spel voor voetbalpools met vrienden, verdiend met reclame.</p></article><article><h3>Tips en odds-vergelijker</h3><p>Een affiliate-site die wedstrijdtips en odds van aanbieders vergelijkt.</p></article><article><h3>Sport + toto</h3><p>De naam leest ook als sport-oto: geschikt voor een sportwinkel of autosport-merk.</p></article></div></div></section><section class="sale" id="te-koop"><div class="wrap"><div>
+<h2>sportoto.nl is te koop</h2>
+<p>Deze site laat zien wat je met deze naam kunt bouwen. De eigenaar verkoopt het domein, en deze startsite kan er op verzoek bij.</p>
+<ul><li>Domein: <b>sportoto.nl</b></li><li>Overdracht via een escrowdienst is mogelijk</li><li>Prijs op aanvraag, serieuze biedingen zijn welkom</li></ul>
+<p>Liever direct mailen? <b class="mailtxt">verkoop@totohub.nl</b></p></div>
+<form id="bidform"><h3>Doe een bod</h3>
+<div class="row2"><label for="bn">Naam<input id="bn" name="bn" required autocomplete="name"></label>
+<label for="bm">E-mail<input id="bm" name="bm" type="email" required autocomplete="email"></label></div>
+<label for="bb">Je bod in euro<input id="bb" name="bb" inputmode="numeric" placeholder="bijv. 5000"></label>
+<label for="bt">Bericht<textarea id="bt" name="bt" rows="3" placeholder="Waar wil je de naam voor gebruiken?"></textarea></label>
+<button type="submit">Bod klaarzetten</button>
+<div id="bout" hidden></div></form></div></section>
+<footer class="foot"><div class="wrap"><p><b>Wat kost gokken? Stop op tijd. 18+</b></p><p>Demonstratiesite: hier worden geen loten verkocht en geen weddenschappen aangenomen. Alle bedragen, wedstrijden en uitslagen zijn voorbeelden. sportoto.nl is niet verbonden met een bestaande loterij of kansspelaanbieder.</p><p>© 2026 sportoto.nl · <a href="#te-koop" style="color:inherit">Dit domein is te koop</a></p></div></footer>
+<script>{
+const S=[['Voetbal',214],['Tennis',58],['Basketbal',33],['Darts',12],['Wielrennen',6],['Formule 1',2],['Hockey',18],['Schaatsen',4]];
+document.getElementById('sports').innerHTML=S.map((s,i)=>`<button class="${i?'':'on'}">${s[0]} <small>${s[1]}</small></button>`).join('');
+const L=[['Voetbal · Nederland · Eerste divisie',[['14:30','Amsterdam Noord','Rotterdam Zuid',2.10,3.40,3.25,0],['16:45','Eindhoven City','Utrecht Centraal',1.55,4.10,5.60,1],['20:00','Zwolle','Groningen',2.45,3.30,2.80,0]]],
+['Voetbal · Europa · Bekertoernooi',[['18:45','Brussel','Lissabon',2.60,3.20,2.70,0],['21:00','Milaan','Dortmund',1.95,3.50,3.80,0]]],
+['Darts · Wereldkampioenschap',[['20:30','Speler A','Speler B',1.70,0,2.15,0]]]];
+let id=0;document.getElementById('lgs').innerHTML=L.map(l=>`<section class="lg"><h2>${l[0]}</h2>${l[1].map(m=>{const k=id++;return `<div class="m"><div class="t">${m[6]?'<b>Live</b>':''}${m[0]}</div><div class="n"><div>${m[1]}</div><div>${m[2]}</div></div>${[['1',m[3]],['X',m[4]],['2',m[5]]].map(o=>o[1]?`<button class="o" data-k="${k}" data-p="${o[0]}" data-v="${o[1]}" data-n="${m[1]} – ${m[2]}"><small>${o[0]}</small>${o[1].toFixed(2)}</button>`:'<span></span>').join('')}</div>`}).join('')}</section>`).join('');
+const sel=new Map(),st=document.getElementById('stake'),eur=n=>'€ '+n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
+const draw=()=>{const box=document.getElementById('sl');document.getElementById('cnt').textContent=sel.size;
+document.querySelectorAll('.o').forEach(b=>b.classList.toggle('on',sel.get(b.dataset.k)?.p===b.dataset.p));
+if(!sel.size){box.innerHTML='<p class="emp">Klik op een odd om hem toe te voegen.</p>';document.getElementById('to').textContent='–';document.getElementById('pay').textContent='–';return}
+box.innerHTML=[...sel].map(([k,s])=>`<div class="si"><div><small>${s.n}</small><br>Uitslag ${s.p}</div><b>${s.v.toFixed(2)}</b><button data-r="${k}" aria-label="Verwijder">×</button></div>`).join('');
+const t=[...sel.values()].reduce((a,s)=>a*s.v,1),z=parseFloat(st.value.replace(',','.'))||0;
+document.getElementById('to').textContent=t.toFixed(2);document.getElementById('pay').textContent=eur(t*z)};
+document.getElementById('lgs').addEventListener('click',e=>{const b=e.target.closest('.o');if(!b)return;const k=b.dataset.k;
+if(sel.get(k)?.p===b.dataset.p)sel.delete(k);else sel.set(k,{p:b.dataset.p,v:+b.dataset.v,n:b.dataset.n});draw()});
+document.getElementById('sl').addEventListener('click',e=>{const r=e.target.dataset.r;if(r!=null){sel.delete(r);draw()}});
+st.addEventListener('input',draw);
+document.querySelectorAll('.tabs button,.sl button').forEach(b=>b.addEventListener('click',()=>{[...b.parentNode.children].forEach(x=>x.classList.toggle('on',x===b))}));
+sel.set('1',{p:'1',v:1.55,n:'Eindhoven City – Utrecht Centraal'});sel.set('3',{p:'X',v:3.20,n:'Brussel – Lissabon'});draw();
+}</script>
+<script>{const MAIL="verkoop@totohub.nl",DOM="sportoto.nl",f=document.getElementById('bidform'),o=document.getElementById('bout');
+f.addEventListener('submit',e=>{e.preventDefault();const g=i=>document.getElementById(i).value.trim();
+const body='Naam: '+g('bn')+'\nE-mail: '+g('bm')+'\nBod: € '+g('bb')+'\n\n'+g('bt');
+const url='mailto:'+MAIL+'?subject='+encodeURIComponent('Bod op '+DOM)+'&body='+encodeURIComponent(body);
+o.hidden=false;o.textContent='';const p=document.createElement('p');p.style.margin='0';p.append('Je bod staat klaar, maar is nog niet verstuurd. ');
+const a=document.createElement('a');a.href=url;a.textContent='Open in je mailprogramma';p.append(a,' of stuur het zelf naar '+MAIL+'.');
+const c=document.createElement('button');c.type='button';c.textContent='Kopieer bericht';c.onclick=()=>{navigator.clipboard.writeText(body).then(()=>c.textContent='Gekopieerd',()=>c.textContent='Kopiëren lukte niet')};o.append(p,c)})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
